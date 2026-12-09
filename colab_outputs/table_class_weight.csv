@@ -1,0 +1,3 @@
+setting,accuracy_descriptions_%,macro_F1,accuracy_records_%,recall_Localization_Mapping,recall_Planning
+Normal weights,80.2,0.76,60.1,0.42,0.93
+Higher weight to small categories,80.6,0.77,61.4,0.58,0.87

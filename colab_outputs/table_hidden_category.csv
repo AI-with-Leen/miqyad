@@ -1,0 +1,9 @@
+hidden_category,n_texts,flagged_hidden_%,false_alarm_known_%
+Planning,290,48.3,22.9
+Perception,196,48.5,18.0
+Other / Unclear,102,43.1,18.9
+Control,101,35.6,14.2
+Software / Hardware,79,59.5,16.8
+Other Road Users,73,31.5,17.1
+Prediction,72,25.0,22.9
+Localization / Mapping,31,61.3,19.7
