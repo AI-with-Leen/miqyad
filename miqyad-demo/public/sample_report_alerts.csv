@@ -1,0 +1,41 @@
+date,description
+2024-01-01,"The AV stopped for a construction zone due to lane blockage. As a result, Driver safely disengaged and resumed manual control."
+2024-02-04,Accelerator pedal pressed to increase velocity of the vehicle. Driver took over due to inappropriate slowdown after lane change approaching green light.
+2024-03-07,"The autonomous system perceives and understands the environment by processing raw camera inputs, detecting surfaces and objects in a scene, and calculating distance, velocity and motion vector for every pixel. Ghost AV Test Drivers are trained to disengage proactively. The AV Test Driver took control based on their assessment that the Ghost vehicle was driving too closely to the preceding vehicle in the particular driving environment."
+2024-04-10,"Weather(Cloudy): Driver's safety decision to takeover because the front car was parked too close from us at the right of the ego lane, outise of ODD"
+2024-05-13,The ADS initiated a disengagement due to a diagnosed issue with the motion plan. The Safety Driver was able to safely take control of the vehicle.
+2024-06-16,"The AV was unable to handle the Emergency Vehicle entering the merge lanes. As a result, the driver safely disengaged and resumed manual control."
+2024-07-19,The system disengaged because the driver seat belt not being properly fastened.
+2024-08-22,Planning behavior provider module timeout.
+2024-09-25,"Planning; as a precaution, the safety operator intervened to avoid the risk of being rear-ended by a vehicle when Autonomous Driving Vehicle wrongly stopped for open railway gate."
+2024-10-01,"Weather (Cloudy, Light Rain): Controls disegaged during stop at traffic light intersection, unknown cause"
+2024-11-04,Planning Logic: Incorrect planner trajectory fails to adequately yield to turning cross traffic agent
+2024-01-07,Brake pedal pressed to reduce the velocity of the vehicle. Driver took over for ego vehicle creeping into 4-way stop intersection while yielding to pedestrians.
+2024-02-10,Safety Driver disengaged to manually drive past pedestrians near the road.
+2024-03-13,"Weather(Sunny): The vehicle false braked when the object is too far from the vehicle, No unusual conditions were observed"
+2024-04-16,Vehicle driver took over for safety. Late deceleration due to inaccurate path planning
+2024-05-19,"Safety Driver disengaged autonomous mode upon judging that the autonomous lane change maneuver would not have been safe to perform. Root cause: object, lane detection or other issue. Conditions: Non-inclement weather, dry roads, no other factors involved."
+2024-06-22,"The AV system exited autonomous mode due to hardware irregularity. While the car crossed a bumpy intersection, the AV system detected abnormal car status data, causing it to exit autonomous mode."
+2024-07-25,"Weather(Sunny): Controls disengaged at pedestrian crossing due to requesting deceleration above threshold, internal safety concept rules"
+2024-08-01,Accelerator pedal pressed to increase velocity of the vehicle. Driver took over for incomplete lane change at a red light.
+2024-09-04,The planner was not able to generate a valid trajectory. The system asked the operator to take control of the vehicle. A valid trajectory could not be generated.
+2024-10-07,Driver disengaged with steering input. Driver took over during split into turning lane because tailgating vehicle was too close.
+2024-11-10,Safety Driver disengaged autonomous mode due to issue with lane change maneuver.
+2024-01-13,"Planning; as a precaution, the safety operator intervened to avoid the risk of being rear-ended by a vehicle after the Autonomous Driving Vehicle nudged around garbage on the road."
+2024-02-16,"Accelerator pedal pressed to increase velocity of the vehicle. Driver took over for slow lane change, getting too close to other vehicle."
+2024-03-19,Driver disengagement due to planning discrepancy in the determination of autonomous vehicle speed
+2024-04-22,Accelerator pedal pressed to increase velocity of the vehicle. Driver took over because ego vehicle was getting stuck looking for a lane change gap.
+2024-05-25,Planning discrepancy. System planned incorrect trajectory based on a scooterist making a late cut-in to Zoox's lane of traffic.
+2024-06-01,Accelerator pedal pressed to increase velocity of the vehicle. Driver took over due to improper yielding to a pedestrian near roadway during left turn.
+2024-07-04,Driver disengaged with steering input. Driver took over for unstable braking and swerving around articulated bus.
+2024-08-07,Planning discrepancy; system planned incorrect trajectory due to oncoming vehicle illegally cutting into lane of traffic
+2024-09-10,Discrepancy in planning around vehicle making aggressive cut through in front of ego car
+2024-10-13,"Weather(Cloudy): Stopped at a stop intersection, disruption in the stop strategy due to an anomly in the distance to stop lane management (take over to pass the stop), perception issue"
+2024-11-16,"Weather(Sunny), Daylight: Perception Issue - AV too close to front vehicle - Distance Calculation error"
+2024-01-19,Vehicle driver took over for safety. Not entering intersection due to inaccurate decision making
+2024-02-22,Planning Logic: Planner trajectory inadequately yields for tailgating agent
+2024-03-25,"Discrepancy in planning. While throughlanes were fully blocked by traffic jam, AV was trying to diverge to the right lane but too close to other vehicles"
+2024-04-01,Accelerator pedal pressed to increase velocity of the vehicle. Driver took over for sluggish speed while searching for lane change gap.
+2024-05-04,"The car should have stayed in the left lane, but tended to the right lane. Conditions: Non-inclement weather, dry roads, no other factors involved"
+2024-06-07,"Planning; as a precaution, the safety operator intervened to avoid being rear-ended by a vehicle after the ADV made a lane change."
+2024-07-10,"Planning; as a precaution, the safety operator intervened for the ADV insufficiently yielding to a vehicle making a protected left turn."

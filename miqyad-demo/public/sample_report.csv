@@ -1,0 +1,31 @@
+company,date,description
+Operator A,2024-12-05,The steering did not respond smoothly and the driver took manual control.
+Operator A,2024-12-09,Accelerator pedal pressed to increase velocity of the vehicle. Driver took over for braking and rough trajectory during lane change.
+Operator A,2024-12-03,Something felt wrong with the vehicle.
+Operator C,2024-12-11,The vehicle misjudged the speed of an approaching motorcycle.
+Operator C,2024-12-10,Driver took over.
+Operator B,2024-12-27,The vehicle behaved unexpectedly.
+Operator A,2024-12-20,"Safety Driver disengaged autonomous mode to ensure no stopping at traffic light or stop line. Root cause: inaccurate traffic light or stop line detection. Conditions: Non-inclement weather, dry roads, no other factors involved."
+Operator A,2024-12-19,"The AV exhibited late braking due to delayed perception of the lead vehicle. As a result, the driver safely disengaged and resumed manual control."
+Operator A,2024-12-01,Disengagement during testing.
+Operator A,2024-12-20,Hardware fault reported by the onboard computer.
+Operator A,2024-12-22,Driver disengaged with steering input. Driver took over for wobbly pathing while driving straight in-lane.
+Operator A,2024-12-23,A delivery van stopped suddenly in front of the vehicle without warning.
+Operator A,2024-12-11,A cyclist appeared from behind a parked car and the vehicle braked hard.
+Operator A,2024-12-03,Vehicle driver took over for safety. Inaccurate lane-keeping due to inaccurate path planning
+Operator B,2024-12-10,Driver disengaged with steering input. Driver took over during split into turning lane because tailgating vehicle was too close.
+Operator B,2024-12-12,GPS signal was lost inside the tunnel and the vehicle could not locate itself.
+Operator A,2024-12-27,The software restarted unexpectedly while driving.
+Operator C,2024-12-10,A bird flew close to the front sensor and the system stopped the vehicle.
+Operator C,2024-12-16,The vehicle planned a lane change too late and the safety driver took over.
+Operator C,2024-12-23,The vehicle did not follow the expected route near the roadworks.
+Operator A,2024-12-11,The vehicle did not detect a pedestrian crossing the road and the safety driver took over.
+Operator A,2024-12-06,The map did not match the new road layout.
+Operator C,2024-12-16,Planner discrepancy. System planned incorrect trajectory in response to an emergency vehicle detection.
+Operator A,2024-12-16,Perception; the safety operator intervened due to perception deficiency where the system failed to detect an object correctly.
+Operator B,2024-12-23,Vehicle driver took over for safety. Incorrect lane-switching due to inaccurate path planning
+Operator B,2024-12-06,"The AV stopped for a construction zone due to lane blockage. As a result, Driver safely disengaged and resumed manual control."
+Operator A,2024-12-02,The system asked for assistance.
+Operator B,2024-12-09,"Weather(Sunny): The vehicle braked too early when the object is too far from the vehicle, No unusual conditions were observed"
+Operator B,2024-12-01,The camera was blocked by direct sunlight.
+Operator A,2024-12-24,Driver disengagement due to safety monitor notification of sensor input delay

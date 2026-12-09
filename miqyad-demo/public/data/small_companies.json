@@ -1,0 +1,92 @@
+[
+ {
+  "company": "ZOOX",
+  "records": 80,
+  "last_record": "2024-11-11"
+ },
+ {
+  "company": "NVIDIA",
+  "records": 55,
+  "last_record": "2022-09-08"
+ },
+ {
+  "company": "INTEL",
+  "records": 52,
+  "last_record": "2022-09-28"
+ },
+ {
+  "company": "NISSAN NORTH AMERICA",
+  "records": 51,
+  "last_record": "2024-09-06"
+ },
+ {
+  "company": "PONY",
+  "records": 44,
+  "last_record": "2024-05-28"
+ },
+ {
+  "company": "WOVEN BY TOYOTA U S",
+  "records": 42,
+  "last_record": "2023-10-30"
+ },
+ {
+  "company": "AURORA OPERATIONS",
+  "records": 37,
+  "last_record": "2023-11-03"
+ },
+ {
+  "company": "CRUISE",
+  "records": 31,
+  "last_record": "2024-11-14"
+ },
+ {
+  "company": "UDELV",
+  "records": 27,
+  "last_record": "2021-02-01"
+ },
+ {
+  "company": "LYFT",
+  "records": 23,
+  "last_record": "2021-06-04"
+ },
+ {
+  "company": "GATIK",
+  "records": 12,
+  "last_record": "2024-10-15"
+ },
+ {
+  "company": "WERIDE",
+  "records": 11,
+  "last_record": "2024-12-03"
+ },
+ {
+  "company": "QCRAFT",
+  "records": 8,
+  "last_record": "2021-11-11"
+ },
+ {
+  "company": "APOLLO",
+  "records": 4,
+  "last_record": "2023-10-16"
+ },
+ {
+  "company": "DIDI RESEARCH AMERICA",
+  "records": 4,
+  "last_record": "2023-03-31"
+ },
+ {
+  "company": "DEEPROUTE",
+  "records": 2,
+  "last_record": "2021-09-10"
+ },
+ {
+  "company": "ARGO",
+  "records": 2,
+  "last_record": "2022-09-22"
+ },
+ {
+  "company": "AUTOX",
+  "records": 2,
+  "last_record": "2022-11-18"
+ }
+]
