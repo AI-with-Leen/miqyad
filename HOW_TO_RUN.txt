@@ -1,0 +1,10 @@
+HOW TO RUN THE DEMO (Windows)
+1. Copy this folder to a short English path, for example C:\Miqyad_Project
+2. Open Command Prompt in the folder and run once:   pip install -r requirements.txt
+3. Double click start_demo.bat  (the first time it takes about one minute)
+4. Open http://localhost:8000 in the browser
+5. To stop: press Ctrl+C in the black window
+
+Mac or Linux:  pip install -r requirements.txt   then   ./start_demo.sh
+
+Colab: open Group_10_CCAI_411_AV_Framework.ipynb (it runs the full analysis, including BERT).
