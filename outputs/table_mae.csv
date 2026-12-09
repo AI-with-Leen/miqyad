@@ -1,0 +1,5 @@
+,MAE_1_month,MAE_3_months
+naive,48.6,90.3
+moving_avg_3,58.9,123.5
+ETS_damped,48.8,92.9
+ARIMA_best_AIC,49.2,89.7
